@@ -1,0 +1,1 @@
+Tijdens de anaylyse fase ben ik samen met mijn groepje naar onze opdrachtgever toegegaan. Van te voren had ik een aantal vragen voor de debriefing voorbereid. De opdrachtgever waardoor de briefing is gegeven is de Voorhoede.
