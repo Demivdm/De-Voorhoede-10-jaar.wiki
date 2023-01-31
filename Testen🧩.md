@@ -6,4 +6,4 @@ Verder heb ik getest door op vrijdag 27-1 de pagina aan de opdrachtgever te late
 
 Ik heb als feedback gekregen dat ik nog iets met een hover kan doen. Daarnaast is de achtergrond kleur van het formulier niet toegankelijk.
 
-Naast de mobiele versie zou er ook een desktop versie zijn. In mijn desktopversie staat nog niet alles op de juiste plek, ook dit heb ik laten zien. Declan had ook niet verwacht dat alles helemaal perfect af zou zijn. Voor alle feedback die ik heb gekregen heb ik LINK NAAR ISSUES aangemaakt.
+Naast de mobiele versie zou er ook een desktop versie zijn. In mijn desktopversie staat nog niet alles op de juiste plek, ook dit heb ik laten zien. Declan had ook niet verwacht dat alles helemaal perfect af zou zijn. Voor alle feedback die ik heb gekregen heb ik [issues](https://github.com/Demivdm/De-Voorhoede-10-jaar/issues) aangemaakt.
