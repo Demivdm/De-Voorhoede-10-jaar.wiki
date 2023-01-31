@@ -5,3 +5,7 @@ Nadat ik bij de ontwerp fase het Figma bestand in blokken had verdeeld ben ik be
 Ik wist niet goed hoe ik de tijdlijn moest maken. Ralph heeft in de discord groep een handige video gestuurd hoe de tijdlijn gemaakt kan worden. Ik dacht dat de streep van de tijdlijn een div zou zijn, maar ik kwam erachter dat de lijn veel makkelijker te maken is met ::before.
 
 Er was ook een ronde afbeelding die eigenlijk te lang was. Ik heb hier een div omheen gezet met de juiste afmetingen en overflow uitgezet zodat de afbeelding precies goed werd bijgesneden.
+
+Bron:
+
+[Video voor tijdlijn](https://www.youtube.com/watch?v=L9W33EuGjoY)
